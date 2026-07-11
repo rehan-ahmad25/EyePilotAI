@@ -1,0 +1,17 @@
+# EyePilot AI - Python dependencies
+# Tested with Python 3.11 / 3.12
+#
+# IMPORTANT on mediapipe: versions 0.10.30+ (e.g. 0.10.31, 0.10.35) removed
+# the legacy Solutions Python API (mediapipe.python.solutions.face_mesh)
+# from the wheel entirely - see google-ai-edge/mediapipe issue #6192.
+# This project's eye_tracking/tracker.py relies on that legacy API, so
+# mediapipe is pinned to an exact version below that still ships it.
+# Do NOT change this to `mediapipe>=0.10.9` or let it float to latest.
+
+PyQt6>=6.6.0
+opencv-python>=4.9.0
+mediapipe==0.10.14
+pyautogui>=0.9.54
+mss>=9.0.1
+numpy<2.0
+Pillow>=10.2.0

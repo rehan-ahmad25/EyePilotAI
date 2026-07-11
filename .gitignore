@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# EyePilot AI runtime data
+logs/*.log*
+recordings/*.mp4
+settings.json
+calibration.json
+models/*.task
+models/*.tflite
+
+# OS
+.DS_Store
+Thumbs.db

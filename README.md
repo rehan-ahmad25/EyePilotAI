@@ -85,27 +85,6 @@ Run the project
 ```bash
 python main.py
 ```
-
----
-
-## 📸 Screenshots
-
-### Main Window
-
-*(Add screenshot here)*
-
-### Calibration
-
-*(Add screenshot here)*
-
-### Eye Tracking
-
-*(Add screenshot here)*
-
-### Screen Recording
-
-*(Add screenshot here)*
-
 ---
 
 ## 🔮 Future Improvements
